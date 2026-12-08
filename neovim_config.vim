@@ -50,6 +50,9 @@ Plug 'rickhowe/diffchar.vim'
 " Slime to send commands to a neovim terminal
 Plug 'jpalardy/vim-slime'
 
+" Adding python-specific text objects
+Plug 'jeetsukumaran/vim-pythonsense'
+
 call plug#end()
 " NOTE: plug#end() automatically executes the following:
 " filetype plugin indent on
@@ -174,12 +177,12 @@ set sessionoptions+=sesdir
 " I am learning a lot of vim commands, and there are a bunch that are
 " C-specific that I will probably never use. I want to explicitly unmap them
 " so that I can see whether they are available to remap as something else.
-" nunmap ]/
-" nunmap ]*
-" nunmap [/
-" nunmap [*
-" nunmap [#
-" nunmap ]#
+" nnoremap ]/ <Nop>
+" nnoremap ]* <Nop>
+" nnoremap [/ <Nop>
+" nnoremap [* <Nop>
+" nnoremap [# <Nop>
+" nnoremap ]# <Nop>
 
 
 " Plugin Configurations
